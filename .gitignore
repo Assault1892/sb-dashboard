@@ -216,3 +216,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local outputs / OS metadata
+device_list.json
+.DS_Store
